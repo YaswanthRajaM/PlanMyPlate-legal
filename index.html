@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlanMyPlate – Legal</title>
+  <style>
+    :root {
+      --primary: #34C759;
+      --dark: #1C1C1E;
+      --sub: #3C3C43;
+      --muted: #8E8E93;
+      --card: #F2F2F7;
+      --border: #E5E5EA;
+      --bg: #FFFFFF;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #30D158;
+        --dark: #F2F2F7;
+        --sub: #EBEBF5CC;
+        --muted: #8E8E93;
+        --card: #1C1C1E;
+        --border: #38383A;
+        --bg: #000000;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--dark);
+      min-height: 100vh;
+      display: flex; align-items: center; justify-content: center;
+      padding: 32px 16px;
+    }
+    .container { max-width: 480px; width: 100%; text-align: center; }
+    .app-icon {
+      width: 80px; height: 80px;
+      background: linear-gradient(135deg, #34C759, #1E8740);
+      border-radius: 20px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 40px;
+      margin: 0 auto 20px;
+      box-shadow: 0 8px 24px rgba(52,199,89,0.3);
+    }
+    h1 { font-size: 26px; font-weight: 700; margin-bottom: 6px; }
+    .tagline { font-size: 15px; color: var(--muted); margin-bottom: 36px; }
+    .cards { display: flex; flex-direction: column; gap: 12px; }
+    a.card {
+      display: flex; align-items: center; gap: 16px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      text-decoration: none;
+      color: var(--dark);
+      transition: opacity 0.15s;
+    }
+    a.card:hover { opacity: 0.75; }
+    .card-icon {
+      width: 44px; height: 44px;
+      background: rgba(52,199,89,0.12);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .card-text { text-align: left; }
+    .card-title { font-size: 15px; font-weight: 600; }
+    .card-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .chevron { margin-left: auto; color: var(--muted); font-size: 18px; }
+    .footer { margin-top: 36px; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="app-icon">🥗</div>
+  <h1>PlanMyPlate</h1>
+  <p class="tagline">Meal planning made simple</p>
+
+  <div class="cards">
+    <a href="privacy-policy.html" class="card">
+      <div class="card-icon">🔒</div>
+      <div class="card-text">
+        <div class="card-title">Privacy Policy</div>
+        <div class="card-sub">How we handle your data</div>
+      </div>
+      <span class="chevron">›</span>
+    </a>
+    <a href="terms-of-use.html" class="card">
+      <div class="card-icon">📄</div>
+      <div class="card-text">
+        <div class="card-title">Terms of Use</div>
+        <div class="card-sub">Rules for using the app</div>
+      </div>
+      <span class="chevron">›</span>
+    </a>
+  </div>
+
+  <p class="footer">© 2025 PlanMyPlate · <a href="mailto:support@planmyplate.app" style="color:var(--primary);text-decoration:none">support@planmyplate.app</a></p>
+</div>
+</body>
+</html>
